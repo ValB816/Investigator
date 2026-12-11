@@ -1,0 +1,5 @@
+# Core runtime dependency (PDF ingestion)
+pypdf>=4.0
+
+# Optional: real LLM backend. Install with `pip install openai` to enable.
+# openai>=1.0

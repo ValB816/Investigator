@@ -1,0 +1,10 @@
+{
+  "transfer_id": "TRX-99218",
+  "date": "2024-03-01",
+  "amount_eur": 48000,
+  "initiated_by": "luca.bianchi",
+  "beneficiary_bank": "Banca Rossi",
+  "beneficiary_account": "IT60X0542811101000000123456",
+  "status": "completed",
+  "flagged": true
+}

@@ -1,0 +1,14 @@
+Incident report - Project Nightingale
+
+On 2024-03-01 at 09:14, an unauthorized login was detected on the account
+belonging to Maria Gomez from an IP address in Milan, Italy. The account
+accessed the financial records server and downloaded a file named
+"q4_forecast.xlsx".
+
+At 09:40 the same day, a wire transfer of 48,000 EUR was initiated to an
+external account at Banca Rossi. The transfer was approved by someone using
+the credentials of Luca Bianchi, the finance manager.
+
+Security contact: John Carter (SOC analyst). John flagged the login as
+suspicious because Maria Gomez was on vacation and physically in Madrid, Spain
+at the time.
