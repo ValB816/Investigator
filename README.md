@@ -1,4 +1,4 @@
-# Investigator 🔍
+# Investigator
 
 A trilingual (**English / Español / Italiano**) command-line **investigation assistant agent**.
 
